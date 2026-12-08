@@ -6,10 +6,12 @@ and suggests savings during peak hours.
 ## Group Members
 | Name | Registration No | GitHub Username |
 |------|-----------------|-----------------|
-| Your name | Your reg no | AzazHaq99 |
+| Azaz ul Haq | 09-131262-054 | AzazHaq99 |
 | Friend name | Reg no | username |
 
 ## How to Run
+```
 g++ *.cpp -o energy
 ./energy
-wkwdj
+```
+
