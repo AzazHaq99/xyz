@@ -12,3 +12,4 @@ and suggests savings during peak hours.
 ## How to Run
 g++ *.cpp -o energy
 ./energy
+wkwdj
